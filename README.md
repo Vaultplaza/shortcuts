@@ -41,3 +41,8 @@ A shortcut is only as good as what's behind it. On its own, `cp` writes a note. 
 Your shortcuts are plain text in your own instructions file. Read them, edit them, take them with you.
 
 MIT licence.
+
+## More free tools from Vault Plaza
+
+- **[Vault Auditor](https://github.com/Vaultplaza/vault-auditor):** See what your AI agent can't find in your vault.
+- **[Night Shift](https://github.com/Vaultplaza/night-shift):** Go to sleep. Wake up to finished work.
